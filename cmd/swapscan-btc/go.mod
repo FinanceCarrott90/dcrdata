@@ -1,6 +1,6 @@
 module github.com/decred/dcrdata/cmd/swapscan-btc
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/btcsuite/btcd v0.23.3
@@ -15,6 +15,6 @@ require (
 	github.com/btcsuite/websocket v0.0.0-20150119174127-31079b680792 // indirect
 	github.com/decred/dcrd/crypto/blake256 v1.0.0 // indirect
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1 // indirect
-	golang.org/x/crypto v0.7.0 // indirect
-	golang.org/x/sys v0.6.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 )
